@@ -1,0 +1,13 @@
+This C# version of TeddyBear supports a system that is called "AltDrive", and it's used in the config files of well all levels.
+
+How does it work?
+
+Easy... You do know that all drives can have a label, right? You can set these in the File Explorer on through the command prompt with the "label" command. Now if you've set the label of your USB stick for example to "myUSBStick" and you want to refer to "MyPicture.png" in your configuration files you can refer to it as "myUSBStick:MyPicture.png", and TeddyBear should be able to find it. (Put neither slashes nor backslashes directly behind : in this system).
+
+Why was this system set up?
+Unlike Mac and Linux were drives are mounted and in 99.9% of the cases to the same kind of folder (unless something went  wrong requiring you to fix things up). So "/Volumes/myUSBStick/MyPicture.png" is a pretty safe reference on Mac. And even if you switch between Macs, this reference can safely be the same.
+On Windows, this doesn't work like that, as Windows uses (a heirloom of the past) drive letters. And you can never be sure the same external device is linked to the the same drive letter and especially not when you have to switch between computers. This also means that if you work with multiple designers things can be f---ed up even more.
+
+AltDrive can help... a little. Although this is not entirely perfect, but AltDrive will detect which volume-labels are used on each drive letter and connect it as described above. So no matter which drive letter the device with your work is mounted to, AltDrive will find it all the same. That was the idea.
+
+Programs with full Mac Compatibility (which I didn't go for in this version of TeddyBear, as I am not willing to bow to Apple's stupidity in their current business focus) with AltDrive will automatically switch to trying to find the drives mounted in the /Volumes/ folder, as that is where Mac normally mounts all its storage devices. Linux is a harder case, as on Linux this can differ per distro. /media and ~/media are both most common but not the standard, as the word "standard" or "standardization" (and any other word referencing to needful demands that make a system useful) are among the foulest of words in the Linux community. AltDrive is not yet able to list through mounted drives yet, so some improvising is required. A few extra config settings will have to do. Since VirtualBox does not accept my 64bit computer as a 64bit computer and 32bit Linux distros being close to extinct now, there's nothing I can do to cover that up, as I have no means to research and test things out properly. 
