@@ -1,0 +1,1 @@
+At any point in the editor you can just press ctrl-q, and TeddyBear will immediately save the last changes and exit.
