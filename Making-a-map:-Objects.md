@@ -76,7 +76,7 @@ The spot will now be marked on the map as "O:1". Well, the "O" stands for "Objec
 
 ### Modifying and removing objects
 
-Since objects can stack up, it's not just putting a new object on the map and the old one is removed. But still you do want to get rid of faulty objects, doncha? Here goes, click the object marker on the map with the RIGHT mouse button, and in the toolbox on the right you'll see a list of all objects on that particular spot. The kind of object is shown, plus the string you set in the project file, so you can easily see what object we're talking about. Now select that object in question in the list and you get the question list. If you click "Delete" here the object will be removed, if you just wanna change the data, you can just do so, and hit Escape when you are done.
+Since objects can stack up, it's not just putting a new object on the map and the old one is removed. But still you do want to get rid of faulty objects, doncha? Here goes, click the object marker on the map with the RIGHT mouse button, and in the toolbox on the right you'll see a list of all objects on that particular spot. The kind of object is shown, plus the string you set in the project file, so you can easily see what object we're talking about. Now select that object in question in the list and you get the question list. If you press Shift-Delete here the object will be removed, if you just wanna change the data, you can just do so, and hit Escape when you are done.
 
 
 And that is basically how objects work.
