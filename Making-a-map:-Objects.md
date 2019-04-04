@@ -65,6 +65,19 @@ ListObject.Bonus=ExtraScore
 ~~~
 And with THAT all set, all preparations are done, but now for putting the objects into the map itself.
 
+## Object placement in the map itself
+
+First of all set the toolbox to the "Objects" tab. 
+Then you'll need to select the object you want to put into the map. You can do that by either pressing ctrl-b or by choosing the item in the pull down menus. All objects you created will be listed here in alphabetic order (Will always be alphabetic no matter in which order you placed the objects in your list, although upper case comes before lower case in ASCII, so I deem it likely that "zzz" comes before "AAA". That is just an ASCII thing).
+
+Well, putting the object onto the map is almost the same as with zones and layers, with the big difference that you can only assign one tile spot per object assignment (for obvious reasons). As soon as you do, you'll immediately see a new screen where the data you need to give to the object as defined in your project file. You can just press Escape when you are done.
+
+The spot will now be marked on the map as "O:1". Well, the "O" stands for "Object" and the "1" stands for the fact that only one object is on that specific tile right now. As you know in TeddyBear you can just stack up objects on each tile spot like crazy, so if you place another one on that same spot that object will be marked as "O:2", and when you got 3 then it's "O:3" et cetera, and so on, enzovoorts, und so weiter.
+
+### Modifying and removing objects
+
+Since objects can stack up, it's not just putting a new object on the map and the old one is removed. But still you do want to get rid of faulty objects, doncha? 
+
 
 
 ==UNFINISHED DOCUMENT==
