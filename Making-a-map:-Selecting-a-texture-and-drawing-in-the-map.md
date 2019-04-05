@@ -1,3 +1,5 @@
+# General approach
+
 A Teddybear map can bear 255 textures in the current version. A few measures to expand that in the future have been taken, but I actually doubt you'll even need that unless you are very extremely beyond professional. 
 
 (Yes, nerds out there, it's 255 and NOT 256, as value 0 is reserved for containing nothing at all).
@@ -13,3 +15,11 @@ You will see four settings for each layer.
 - *Auto* This will basically override all other settings, and whenever you draw with this texture, TeddyBear will automatically switch to the layer set. (Please note that if you set multiple layers on Auto on one texture that you are actually doing something stupid and the results can be a bit surprising, so never do that).
 
 And now you can just draw textures in with the "drag-squares" method. 
+
+# The "All Textures" feature
+
+Isn't it sometimes a bit frustrating? Having to lead each and every texture one by onto each spot? Yes, it is, and it's not needed, either! Why would you do such stupid work yourself when you can let the computer do it, eh?
+
+When you call for the "All Textures" feature, either in the pull down menus or by pressing ctrl-r, TeddyBear will ask you for a "prefix". Now TeddyBear will try to assign all textures with that prefix it can find to the first empty spot it sees. Of course, once all spots have been taken, no more textures can be loaded, and TeddyBear won't even attempt to.
+
+Now what good does this do, you wonder? Imagine this. You are creating a platformer with TeddyBear and you've decided to give all world its own theme. For example, first a circus theme, and then a horror theme and so on. If you create, say 5 maps per world, it would be very very frustrating having to lead all circus textures for all maps in this world, right. Well, if you now type "GFX/Textures/Circus/" for example, all textures in this folder will be loaded. The order is mostly alphabetic. Also note this system is (YES, EVEN ON LINUX) case INsensitive. (Nerdy talk: This is because TeddyBear fakes a JCR6 file out of your texture folder. It pretends to be a JCR6 file, and since JCR6 handles its entries case insensitively, it will do the same with your folder). 
